@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ElectroRem — Puterea curentului în mâinile tale</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="ELECTROREM (4).png" alt="ElectroRem" />
+      </div>
+
+        <nav class="navbar">
+        <div class="dropdown">
+            <button class="dropbtn" onclick="toggleDropdown()"><img src="list.png" class="pozalista"></button>
+          <div class="dropdown-content">
+        <a href="#">Acasă</a>
+        <a href="#produse">Produse</a>
+        <a href="#servicii">Servicii</a>
+        <a href="#despre-noi">Despre noi</a>
+        <a href="#contact">Contact</a>
+          </div>
+        </div>
+        <script>
+          function toggleDropdown() {
+            document.querySelector('.dropdown').classList.toggle('show');
+          }
+
+          window.onclick = function(event) {
+           if (!event.target.matches('.dropbtn')) {
+          document.querySelector('.dropdown').classList.remove('show');
+        }
+      }
+        </script>
+      </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <img class="hero-bg" src="oras.jpg" alt="Oraș noaptea - fundal ElectroRem" />
+    <div class="container hero-content">
+      <h1>PUTEREA CURENTULUI<br /><span>ÎN MÂINILE TALE</span> <img src="fulger.png" class="fulger"></h1>
+    </div>
+  </section>
+
+  <main>
+    <section id="produse" class="products section">
+      <div class="container">
+        <h2>Produse</h2>
+        <div class="grid">
+          <a class="card" href="#cabluri">
+            <img src="cabluri.jpg" alt="Cabluri" />
+            <div class="card-caption">Cabluri</div>
+          </a>
+          <a class="card" href="#sigurante">
+            <img src="sigurante.jpg" alt="Siguranțe" />
+            <div class="card-caption">Siguranțe</div>
+          </a>
+          <a class="card" href="#scule">
+            <img src="scule.jpg" alt="Scule" />
+            <div class="card-caption">Scule</div>
+          </a>
+          <a class="card" href="#cleme">
+            <img src="cleme.jpg" alt="Cleme WAGO" />
+            <div class="card-caption">Cleme</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="avantaje" class="advantages section">
+      <div class="container">
+        <h2>Avantajele ElectroRem</h2>
+        <div class="adv-grid">
+          <div class="adv">
+            <div class="pozeav1">
+              <img src="livrare.png"/>
+            </div>
+            <div class="adv-title">Livrare rapidă</div>
+            <div class="adv-sub">În aceeași zi în Sibiu</div>
+          </div>
+          <div class="adv">
+            <div class="pozeav2">
+              <img src="consultanta.png"/>
+            </div>
+            <div class="adv-title">Consultanță tehnică</div>
+            <div class="adv-sub">Recomandări de la electricieni</div>
+          </div>
+          <div class="adv">
+            <div class="pozeav3">
+              <img src="calitate.png"/>
+            </div>
+            <div class="adv-title">Calitate garantată</div>
+            <div class="adv-sub">Branduri verificate</div>
+          </div>
+          <div class="adv">
+            <div class="pozeav4">
+              <img src="gama.png"/>
+            </div>
+            <div class="adv-title">Gamă completă</div>
+            <div class="adv-sub">Cabluri, siguranțe, scule, cleme</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="ELECTROREM (4).png" alt="ElectroRem" />
+      </div>
+      <div class="footer-right">
+        <p>© {year} ElectroRem • Sibiu</p>
+        <p>Email: <a href="mailto:info@electrorem.ro">info@electrorem.ro</a> • Tel: <a href="tel:+40 741 083 962">+40 741 083 962</a></p>
+      </div>
+    </div>
+  </footer>
+  <script>
+    // update year
+    document.querySelector('.site-footer p').innerHTML = document.querySelector('.site-footer p').innerHTML.replace('{year}', new Date().getFullYear());
+  </script>
+</body>
+</html>
